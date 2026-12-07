@@ -2,50 +2,62 @@ openapi: 3.0.3
 info:
   title: Individ API
   version: 1.0.0
-  description: API för att tillhandahålla om individ för givet individ id
+  description: API för att söka fram ett id till en individ baserat på en Idtyp
 
 paths:
-  /individ/{id}:
-    get:
+  /individ/sok:
+    post:
       tags: [IndividController]
-      summary: Hämta information om individ
-      description: Hämta information om individ
-      parameters:
-        - name: id
-          in: path
-          required: true
-          description: Id i UUID format som unikt indentifierar en individ
-          schema:
-            type: string
-            format: uuid
+      operationId: searchIndivid
+      summary: Sök individ
+      description: >
+        Söker efter en individ utifrån en identifierare (t.ex. personnummer).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Idtyp'
       responses:
         '200':
-          description: Förfrågan utförd OK
+          description: Individ hittad OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/GetIndividResponse'
+                $ref: '#/components/schemas/SokIndividResponse'
         '400':
-          description: Felaktig förfrågan (t.ex. id som inte är giltigt UUID)
+          description: Felaktig förfrågan (t.ex. felaktig identifierare)
         '404':
-          description: Finns ingen individ för givet id
+          description: Individ hittades inte
+        '500':
+          description: Internt serverfel
 
 components:
   schemas:
-    GetIndividResponse:
+    SokIndividResponse:
       type: object
+      required:
+        - id
       properties:
         id:
           type: string
           format: uuid
-          description: Id i UUID format som unikt indentifierar en individ
-        typ:
+          description: Individens id
+
+    Idtyp:
+      type: object
+      description: Identifierare för en individ
+      required:
+        - typId
+        - varde
+      properties:
+        typId:
           type: string
-          description: Typ av värde
+          format: uuid
+          description: Unikt ID som identifierar vilken typ av värde som anges
         varde:
           type: string
-          description: Värde som kan användas för att slå upp information om individ
+          description: ID-värde som identifieras av typ
       example:
-        id: "7e4b45d1-3b03-47bb-bbc3-9bcf9f2aa84e"
-        typ: "Pnr"
-        varde: "19990101-9999" 
+        typId: "4c34906c-03d9-425f-9a1a-062ef6eb88c7"
+        varde: "19901010-1234"
