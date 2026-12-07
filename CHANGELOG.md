@@ -1,3 +1,13 @@
+## 1.0.2 (2026-12-07)
+
+### Bug Fixes
+
+-  update with a /sok endpoint ([809e7](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/809e7edc0c1b033) Nils Elveros)  
+-  Use gradle workflows instead of api-npm workflows ([dfddc](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/dfddc50f107ef66) Lars Persson)  
+
+### Dependency updates
+
+- update gradle to v9.4.1 ([7ee12](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/7ee12882d0c46b1) renovate[bot])  
 ## 1.0.1 (2026-03-13)
 
 ### Bug Fixes
