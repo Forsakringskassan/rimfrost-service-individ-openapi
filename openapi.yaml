@@ -53,8 +53,7 @@ components:
       properties:
         typId:
           type: string
-          format: uuid
-          description: Unikt ID som identifierar vilken typ av värde som anges
+          description: Unikt ID som identifierar vilken typ av värde som anges, t.ex. ett UUID eller ett unikt strängnamn som "PERSONNUMMER"
         varde:
           type: string
           description: ID-värde som identifieras av typ
