@@ -25,13 +25,13 @@ allprojects {
 	}
 }
 
-project("rimfrost-individ-api-spec",{
+project("rimfrost-service-individ-openapi-spec",{
 	fkOpenApi {
 		generatorName.set("openapi-yaml")
 	}
 })
 
-project("rimfrost-individ-api-jaxrs-spec",{
+project("rimfrost-service-individ-openapi-jaxrs-spec",{
 	fkOpenApi {
 		generatorName.set("jaxrs-spec")
 	}
