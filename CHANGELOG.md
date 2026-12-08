@@ -1,3 +1,10 @@
+## 1.0.4 (2026-12-08)
+
+### Bug Fixes
+
+-  align submodule artifact names with rimfrost-service-* convention ([4a969](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/4a969b8041b4d66) Ulf Slunga)  
+-  ta bort format: uuid från Idtyp.typId ([cd110](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/cd110d086ead8a4) Ulf Slunga)  
+
 ## 1.0.3 (2026-12-08)
 
 ### Bug Fixes
