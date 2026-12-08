@@ -1,3 +1,9 @@
+## 1.0.3 (2026-12-08)
+
+### Bug Fixes
+
+-  update workflows ([9e3f8](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/9e3f8049c30e4ee) Nils Elveros)  
+
 ## 1.0.2 (2026-12-07)
 
 ### Bug Fixes
