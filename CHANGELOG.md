@@ -1,3 +1,9 @@
+## 1.0.5 (2026-12-30)
+
+### Bug Fixes
+
+-  trigger release after pipeline stall ([420a4](https://github.com/Forsakringskassan/rimfrost-service-individ-openapi/commit/420a495ed447d7d) Ulf Slunga)  
+
 ## 1.0.4 (2026-12-08)
 
 ### Bug Fixes
